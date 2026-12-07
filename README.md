@@ -18,6 +18,7 @@ I'm currently a Cybersecurity student at Metropolitan State University of Denver
 
 - CompTIA Linux+
 - Personal-Python-Projects
+- Home-SOC-Lab-Wazuh
 
 ---
 
