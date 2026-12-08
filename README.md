@@ -25,6 +25,7 @@ I'm currently a Cybersecurity student at Metropolitan State University of Denver
 ## 🖥️ Cybersecurity Projects
 
 - [Personal Python Projects](https://github.com/GwBull/Personal-Python-Projects-)
+-  [Home-SOC-Lab-Wazuh](https://github.com/GwBull/Home-SOC-Lab-Wazuh)
 
 ---
 
