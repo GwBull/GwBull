@@ -31,7 +31,7 @@ I'm currently a Cybersecurity student at Metropolitan State University of Denver
 ### [Home SOC Lab – Wazuh](https://github.com/GwBull/Home-SOC-Lab-Wazuh)
 A home-built Security Operations Center lab for detection engineering, log analysis and threat hunting. I simulate an attack from Kali Linux against a monitored Ubuntu endpoint (SSH brute force, compromise, reconnaissance, persistence and log tampering) and detect each stage in Wazuh, with custom detection rules mapped to MITRE ATT&CK.
 
-### [Basic Network CLI Toolkit](https://github.com/GwBull/Personal-Python-Projects-/tree/main/Project%238-Basic-Network-CLI-Toolkit)
+### [Basic Network CLI Toolkit](https://github.com/GwBull/Network-CLI-Toolkit)
 A command-line network toolkit in Python with a menu of tools: a packet sniffer built with scapy and a port scanner built with sockets.
 
 ---
