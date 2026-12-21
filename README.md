@@ -50,8 +50,13 @@ My Python projects as I learn to code, from command-line games to network tools:
 - ⚔️ RPG Game: random stats, three levels, a home base and a shop, built with classes and inheritance
 - 📡 [Basic Network CLI Toolkit](https://github.com/GwBull/Personal-Python-Projects-/tree/main/Project%238-Basic-Network-CLI-Toolkit)
 
-### [CS 1050 Java Repository](https://github.com/GwBull/CS-1050-Java-Repos)
-My assignments and programs from CS 1050 (Java).
+### [CS 1050 – Java Programming](https://github.com/GwBull/CS-1050-Java-Repos)
+My coursework from CS 1050 at MSU Denver (Fall 2026). Across five modules I took Java from a first "Hello" program up to classes, inheritance and file input/output, writing and testing every program in Eclipse and tracking my work with Git.
+
+- 🧮 **Basics and input:** weighted grade calculators, concert ticket pricing with input validation, and a Mad Libs story builder
+- 🔁 **Methods and arrays:** sum and power methods, how Java passes values, array references compared with copies, and grade averages
+- 🚗 **Classes and objects:** a car dealership that reads inventory from text files, shape classes with inheritance, and unit tests
+- 🐾 **Animal Rescue Project:** a multi-part project that tracks pets, weights and food, later rebuilt with `Animal` and `RescueCenter` classes and file I/O
 
 ---
 
